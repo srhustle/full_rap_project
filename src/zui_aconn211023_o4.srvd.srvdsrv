@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_01ACONN211023'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_01ACONN211023'
+  }
+}
+define service ZUI_ACONN211023_O4 provider contracts odata_v4_ui {
+  expose ZC_01ACONN211023;
+}
